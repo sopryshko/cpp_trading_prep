@@ -20,7 +20,7 @@
       "displayName": "Debug with ASan + UBSan",
       "inherits": "debug",
       "cacheVariables": {
-        "CMAKE_CXX_FLAGS": "-fsanitize=address,undefined -fno-omit-frame-pointer"
+        "CMAKE_CXX_FLAGS": "-fsanitize=address,undefined -fno-sanitize-recover=all -fno-omit-frame-pointer"
       }
     },
     {
@@ -47,6 +47,33 @@
       "name": "release",
       "displayName": "Build Release",
       "configurePreset": "release"
+    }
+  ],
+  "testPresets": [
+    {
+      "name": "base",
+      "hidden": true,
+      "output": {
+        "outputOnFailure": true
+      }
+    },
+    {
+      "name": "debug",
+      "displayName": "Test Debug",
+      "configurePreset": "debug",
+      "inherits": "base"
+    },
+    {
+      "name": "asan-ubsan",
+      "displayName": "Test with ASan + UBSan",
+      "configurePreset": "asan-ubsan",
+      "inherits": "base"
+    },
+    {
+      "name": "release",
+      "displayName": "Test Release",
+      "configurePreset": "release",
+      "inherits": "base"
     }
   ]
 }

@@ -1,4 +1,3 @@
-#include "ctp/test_template.h"
 #include <iostream>
 
 int main() {
