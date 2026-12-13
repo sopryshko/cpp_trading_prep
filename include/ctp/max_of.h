@@ -10,4 +10,4 @@ namespace ctp
 
         return b;
     }
-}
+} // namespace ctp

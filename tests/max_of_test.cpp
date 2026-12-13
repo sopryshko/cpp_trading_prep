@@ -1,4 +1,5 @@
 #include <gtest/gtest.h>
+
 #include "ctp/max_of.h"
 
 TEST(MaxOf, ReturnsValueWhenEqual)

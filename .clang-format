@@ -1,0 +1,17 @@
+BasedOnStyle: LLVM
+SortIncludes:
+  Enabled: true
+  IgnoreCase: true
+IncludeBlocks: Regroup
+IncludeCategories:
+  - Regex: '^<'
+    Priority: 1
+  - Regex: '^"'
+    Priority: 2
+BreakBeforeBraces: Allman
+IndentWidth: 4
+NamespaceIndentation: All
+FixNamespaceComments: true
+BreakTemplateDeclarations: Yes
+AllowShortFunctionsOnASingleLine: Empty
+InsertNewlineAtEOF: true
