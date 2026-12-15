@@ -7,7 +7,7 @@ set(CMAKE_CXX_EXTENSIONS OFF)
 
 add_library(ctp_warnings INTERFACE)
 target_compile_options(ctp_warnings
-  INTERFACE -Wall -Wextra -Werror)
+  INTERFACE -Wall -Wextra -Werror -Wconversion)
 
 add_library(ctp INTERFACE)
 target_include_directories(ctp
