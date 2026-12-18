@@ -30,6 +30,7 @@ add_executable(ctp_tests
   tests/clamp_test.cpp
   tests/contains_test.cpp
   tests/counted_test.cpp
+  tests/fixed_vector_test.cpp
 )
 target_link_libraries(ctp_tests
   PRIVATE
