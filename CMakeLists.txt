@@ -29,6 +29,7 @@ add_executable(ctp_tests
   tests/max_of_test.cpp
   tests/clamp_test.cpp
   tests/contains_test.cpp
+  tests/counted_test.cpp
 )
 target_link_libraries(ctp_tests
   PRIVATE
